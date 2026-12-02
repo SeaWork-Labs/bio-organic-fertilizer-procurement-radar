@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "生物有机肥采购招投标商机雷达"
+display_name_en: "Bio-organic Fertilizer Procurement Radar"
+short_description: "查询生物有机肥及含菌有机肥采购商机"
+description: "查询生物有机肥采购招采线索，按产品类别、功能菌与有效活菌数、有机质和理化指标、规格数量、原料包装、登记检测、交付验收和金额口径核验，并排除普通有机肥、单一微生物菌剂、化肥、土壤调理剂、堆肥处置服务及肥料设备；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $bio-organic-fertilizer-procurement-radar 查询生物有机肥采购商机，并保留菌种活菌数、有机质、规格数量、登记检测、交付验收和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天生物有机肥采购项目，先看第1页。"
+  - "查山东果蔬和设施农业项目的生物有机肥采购商机。"
+  - "分析近6个月生物有机肥采购中标线索，说明菌种活菌数、有机质、规格数量、交付和金额口径。"
+examples_en:
+  - "Find nationwide bio-organic fertilizer procurement opportunities from the past 30 days, starting with page one."
+  - "Find bio-organic fertilizer procurements for fruit, vegetable and protected agriculture projects in Shandong."
+  - "Analyze six months of bio-organic fertilizer awards by microbial strain, viable count, organic matter, quantity, delivery and amount basis."
+interface:
+  display_name: "生物有机肥采购招投标商机雷达"
+  short_description: "查询生物有机肥及含菌有机肥采购商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $bio-organic-fertilizer-procurement-radar 查询生物有机肥采购商机。"
